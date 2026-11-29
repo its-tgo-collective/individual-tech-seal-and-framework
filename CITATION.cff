@@ -17,6 +17,5 @@ references:
     doi: "10.5281/zenodo.24093654"
   - type: software
     title: "Do-Not-Sense Mesh (DNS-Mesh)"
+    doi: "10.5281/zenodo.24660460"
     repository-code: "https://github.com/its-tgo-collective/do-not-sense-mesh"
-    # Sobald das Mesh-Repo auf Zenodo released ist, füge hier die DOI ein:
-    # doi: "10.5281/zenodo.XXXXXXXXX"
