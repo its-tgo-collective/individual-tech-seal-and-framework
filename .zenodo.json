@@ -34,7 +34,7 @@
       "resource_type": "other"
     },
     {
-      "identifier": "https://github.com/its-tgo-collective/do-not-sense-mesh",
+      "identifier": "10.5281/zenodo.24660460",
       "relation": "isSupplementedBy",
       "resource_type": "software"
     }
