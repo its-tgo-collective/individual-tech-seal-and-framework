@@ -1,10 +1,4 @@
-### Datei 1.3: `IIS_INVESTMENT_SPEC.md` (Neu erstellen)
-
-# The ITS Investment & Royalty Specification (IIS)
-**The Fair Risk Model for the Decentralized Creator Economy**
-
-**Version:** 1.1.0
-**Status:** Architectural Proposal
+# The ITS Investment & Royalty Specification (IIS)**The Fair Risk Model for the Decentralized Creator Economy****Version:** 1.1.0**Status:** Architectural Proposal
 **License:** CC0 1.0 Universal (Public Domain)
 **Target Audience:** Investors, Creators, System Architects
 
