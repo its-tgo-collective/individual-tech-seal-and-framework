@@ -22,6 +22,8 @@ This repository is not the intellectual property of a single individual. It is t
 3. **The Immutable Core Intent (Protection against Living Documents):** The fundamental rules (anti-AI, fair compensation) are mathematically locked and cannot be altered by corporate acquisitions.
 4. **Voluntary Participation (Protection against Coercion):** The system offers a fair alternative that individuals choose to adopt.
 
+5. **On-Chain Enforcement:** The .seal format is backed by a set of Solidity smart contracts (ITSRoyaltyEngine, ITSAuraRegistry, ITSPenaltyRegistry, ITSTGOGovernance) located in the /contracts folder. These contracts manage the financial incentives (Early Adopter Bonus) and enforce the Z6 rules on the blockchain.
+
 ## The Architecture (ITS & TGO)
 
 *   **The Technical Executive (ITS):** A hardware-enforced licensing protocol. The Z6 Vector prevents unauthorized AI training and enforces compliance at the chip level. The Biography Fragment acts as a cryptographic key for visibility control.
@@ -56,12 +58,13 @@ This independent, non-profit entity will act as the institutional counterpart to
 The ITS protects the code; the TGO protects the human behind it.
 
 ### Integrated Architectures:
-*   **Physical Enforcement (DNS-Mesh):** The ITS provides the Aura and Z6 rules for the [Do-Not-Sense Mesh](https://github.com/its-tgo-collective/do-not-sense-mesh), which protects users from unauthorized 6G ISAC sensing in the physical world. 
-*   **Institutional Guardian (TGO):** The [Tech-Governance-Organization](https://github.com/its-tgo-collective/tech-governance-organization) manages the Authorized Sensing Registry and sanctions.
-*   **Digital Art (NFT Protocol):** The [ITS Art & NFT Protocol](https://github.com/its-tgo-collective/its-art-and-nft-protocol) defines Creative Sanctuaries protected by the DNS-Mesh.
+*   **Physical Enforcement (DNS-Mesh):** The ITS provides the Aura and Z6 rules for the [Do-Not-Sense Mesh (Concept DOI: 10.5281/zenodo.24660460)](https://doi.org/10.5281/zenodo.24660460), which protects users from unauthorized 6G ISAC sensing in the physical world. 
+*   **Institutional Guardian (TGO):** The [Tech-Governance-Organization (Concept DOI: 10.5281/zenodo.24056813)](https://doi.org/10.5281/zenodo.24056813) manages the Authorized Sensing Registry and sanctions.
+*   **Digital Art (NFT Protocol):** The [ITS Art & NFT Protocol (Concept DOI: 10.5281/zenodo.24093654)](https://doi.org/10.5281/zenodo.24093654) defines Creative Sanctuaries protected by the DNS-Mesh.
 
 ## Resources
 
 *   **ITS Concept (Concept DOI):** [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
 *   **TGO Framework (Concept DOI):** [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
 *   **ITS Art & NFT Protocol (Concept DOI):** [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
+*   **DNS-Mesh (Concept DOI):** [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
