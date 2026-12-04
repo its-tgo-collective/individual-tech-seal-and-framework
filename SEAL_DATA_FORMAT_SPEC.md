@@ -141,4 +141,11 @@ Academic References:
 · Data Poisoning: Shan et al.: Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models, IEEE S&P 2024. / Nepenthes (2025).
 · CLOUD Act / Legal: EDPB Recommendations 01/2020 and Schrems II. Encryption is only an effective complementary measure when decryption keys are held exclusively in the EU.
 
+## 10. The Transition Window (The Forced Migration Threshold)
+
+The transition from a fragile, software-based internet to a hardware-secured internet requires a forced move.
+*   **The Problem:** Users and corporations will not move as long as the old, fragile system still functions.
+*   **The Solution:** The Z6 Vector enforces a **Transition Window**. New `.seal` containers created after a TGO-defined deadline will *not* accept unprotected (pre-migration) inputs. 
+*   **The First Mover:** Those who migrate their data, software, and assets *before* the deadline receive an **Early Adopter Token** (tracked on-chain). After the deadline, migrating is still possible, but the processing fees are 10x higher, and the Early Adopter status is permanently lost. The burden of being first is rewarded; the hesitation of the laggards is taxed.
+
 ```
