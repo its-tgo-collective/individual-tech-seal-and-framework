@@ -99,3 +99,42 @@ contract ITSRoyaltyEngine is ReentrancyGuard {
         emit Frozen(projectId, reasonHash);
     }
 }
+
+// SPDX-License-Identifier: ITS-1.1
+pragma solidity ^0.8.20;
+
+contract ITSRoyaltyEngine {
+    // ... (existing structures) ...
+
+    // ZUGZWANG MECHANISM
+    uint256 public transitionDeadline;
+    uint256 public earlyAdopterCount;
+    uint256 public constant MAX_EARLY_ADOPTERS = 10000;
+    uint256 public constant EARLY_ADOPTER_MULTIPLIER = 300; // 3.0x instead of 1.0x
+    mapping(bytes32 => bool) public isEarlyAdopterProject;
+
+    event ProjectMigrated(bytes32 indexed projectId, bool isEarly, uint256 multiplier);
+
+    // Called by the TGO to set the deadline
+    function setTransitionDeadline(uint256 _deadline) external {
+        // require(msg.sender == tgoGovernanceAddress, "Only TGO");
+        transitionDeadline = _deadline;
+    }
+
+    function registerProject(bytes32 projectId) external {
+        require(projects[projectId].founder == address(0), "Already registered");
+        
+        bool isEarly = false;
+        uint256 multiplier = 100; // 1.0x Standard
+
+        if (block.timestamp < transitionDeadline && earlyAdopterCount < MAX_EARLY_ADOPTERS) {
+            isEarly = true;
+            multiplier = EARLY_ADOPTER_MULTIPLIER;
+            earlyAdopterCount++;
+            isEarlyAdopterProject[projectId] = true;
+        }
+
+        // ... (Initialize project with this multiplier) ...
+        emit ProjectMigrated(projectId, isEarly, multiplier);
+    }
+}
