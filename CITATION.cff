@@ -3,9 +3,9 @@ message: "If you use this framework, please cite it as below."
 title: "Individual Tech Seal (ITS) Framework"
 authors:
   - name: "The ITS-TGO Collective"
-version: 1.3.0
+version: 1.4.0
 doi: "10.5281/zenodo.24055640"
-date-released: "2026-11-11"
+date-released: "2026-12-10"
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/individual-tech-seal-and-framework"
 references:
@@ -18,4 +18,6 @@ references:
   - type: software
     title: "Do-Not-Sense Mesh (DNS-Mesh)"
     doi: "10.5281/zenodo.24660460"
-    repository-code: "https://github.com/its-tgo-collective/do-not-sense-mesh"
+  - type: software
+    title: "Neutral Federated Oracle (NFO)"
+    doi: "10.5281/zenodo.24698749"
