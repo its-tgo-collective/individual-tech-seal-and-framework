@@ -1,11 +1,11 @@
 # Individual Tech Seal (ITS)
 **True Digital Ownership for the AI Age**
 
-> **NEW:** Read the [STRATEGIC_IMPACT.md](STRATEGIC_IMPACT.md) to understand the economic and regulatory leverage of this framework.
+> **NEW:** Read our [MANIFESTO.md](MANIFESTO.md) to understand the philosophical foundation, and the [ECOSYSTEM_MAP.md](ECOSYSTEM_MAP.md) to see how the five repositories interconnect.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24055640.svg)](https://doi.org/10.5281/zenodo.24055640)
 
-**Status:** Release v1.3.0 — Hardened & Governance-Aligned
+**Status:** Release v1.4.0 — Distributed Vulnerability Economy & Physical Architecture
 **License for this Text:** CC0 1.0 Universal (Public Domain)
 **License for Protected Works:** ITS Public License v1.1 (See LICENSE file)
 
@@ -22,12 +22,16 @@ This repository is not the intellectual property of a single individual. It is t
 3. **The Immutable Core Intent (Protection against Living Documents):** The fundamental rules (anti-AI, fair compensation) are mathematically locked and cannot be altered by corporate acquisitions.
 4. **Voluntary Participation (Protection against Coercion):** The system offers a fair alternative that individuals choose to adopt.
 
-5. **On-Chain Enforcement:** The .seal format is backed by a set of Solidity smart contracts (ITSRoyaltyEngine, ITSAuraRegistry, ITSPenaltyRegistry, ITSTGOGovernance) located in the /contracts folder. These contracts manage the financial incentives (Early Adopter Bonus) and enforce the Z6 rules on the blockchain.
-
 ## The Architecture (ITS & TGO)
 
 *   **The Technical Executive (ITS):** A hardware-enforced licensing protocol. The Z6 Vector prevents unauthorized AI training and enforces compliance at the chip level. The Biography Fragment acts as a cryptographic key for visibility control.
 *   **The Institutional Guardian (TGO):** A civil-society-funded network that acts as a "lightning rod" for politicians. It sets global standards, sanctions violations, and uses the Cyber Resilience Act (CRA) to force corporations to abandon vulnerable legacy code.
+
+### Key Innovations in this Repository:
+
+*   **The Distributed Vulnerability Economy:** Read [ZERO_DAY_BOUNTY_ECONOMY.md](ZERO_DAY_BOUNTY_ECONOMY.md). We solve the zero-day exploit market problem. Through `ITSBountyEngine.sol` Smart Contracts, all entities profiting from open-source code pay a microscopic micro-tax into a global security pool. This pool pays massive bounties to ethical hackers, while publicly shaming Big Tech corporations that refuse to contribute (Free-Rider Registry).
+*   **Physical Node Architecture:** Read [PHYSICAL_NODE_ARCHITECTURE.md](PHYSICAL_NODE_ARCHITECTURE.md). The separation of the physical infrastructure (Stationary Guardian embedded in concrete) from the human identity (Wearable Aura/PUF). This guarantees that a stolen node is useless hardware, ensuring physical Zero Trust.
+*   **`.seal` Data Container:** Read [SEAL_DATA_FORMAT_SPEC.md](SEAL_DATA_FORMAT_SPEC.md). The cryptographic container that destroys AI scrapers (Context Bomb) and ensures absolute data sovereignty against the CLOUD Act.
 
 ## Why this exists
 
@@ -51,16 +55,14 @@ ITS proposes a different angle:
 
 ## Ecosystem & Future Support
 
-The Individual Tech Seal (ITS) is designed to be the technical and legal foundation for a broader ecosystem. We are currently developing the blueprint for a Tech-Governance-Organization (TGO).
+The Individual Tech Seal (ITS) is the technical foundation for a broader ecosystem:
 
-This independent, non-profit entity will act as the institutional counterpart to the ITS. If a Maintainer is attacked by a corporate entity or faces a critical security breach, the TGO will provide automated access to a pool of paid security experts and legal support.
+*   **Institutional Guardian (TGO):** The [Tech-Governance-Organization](https://github.com/its-tgo-collective/tech-governance-organization) manages the Multi-Signature governance, the Cyber Range, and the Authorized Sensing Registry.
+*   **Physical Enforcement (DNS-Mesh):** The [Do-Not-Sense Mesh](https://github.com/its-tgo-collective/do-not-sense-mesh) protects users from unauthorized 6G ISAC sensing in the physical world.
+*   **Decentralized Intelligence (NFO):** The [Neutral Federated Oracle](https://github.com/its-tgo-collective/neutral-federated-oracle) provides a censorship-resistant, federated AI that validates facts without central data extraction.
+*   **Digital Art (NFT Protocol):** The [ITS Art & NFT Protocol](https://github.com/its-tgo-collective/its-art-and-nft-protocol) defines Creative Sanctuaries protected by the `.seal` format.
 
 The ITS protects the code; the TGO protects the human behind it.
-
-### Integrated Architectures:
-*   **Physical Enforcement (DNS-Mesh):** The ITS provides the Aura and Z6 rules for the [Do-Not-Sense Mesh (Concept DOI: 10.5281/zenodo.24660460)](https://doi.org/10.5281/zenodo.24660460), which protects users from unauthorized 6G ISAC sensing in the physical world. 
-*   **Institutional Guardian (TGO):** The [Tech-Governance-Organization (Concept DOI: 10.5281/zenodo.24056813)](https://doi.org/10.5281/zenodo.24056813) manages the Authorized Sensing Registry and sanctions.
-*   **Digital Art (NFT Protocol):** The [ITS Art & NFT Protocol (Concept DOI: 10.5281/zenodo.24093654)](https://doi.org/10.5281/zenodo.24093654) defines Creative Sanctuaries protected by the DNS-Mesh.
 
 ## Resources
 
@@ -68,3 +70,4 @@ The ITS protects the code; the TGO protects the human behind it.
 *   **TGO Framework (Concept DOI):** [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
 *   **ITS Art & NFT Protocol (Concept DOI):** [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
 *   **DNS-Mesh (Concept DOI):** [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
+*   **NFO (Concept DOI):** [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
