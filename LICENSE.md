@@ -1,5 +1,5 @@
 INDIVIDUAL TECH SEAL (ITS) PUBLIC LICENSE
-Version 1.2.0-draft – Consolidated, Aura-Bound & Network-Protected
+Version 1.2.0 – Consolidated, Aura-Bound & Network-Protected
 December 2026
 Copyright (c) 2026 – The ITS Collective (The Commons of Civil Society)
 
@@ -45,7 +45,6 @@ address specified in the NOTICE, which enforces micro-royalties, bonds, escrow,
 and penalty payments. A Smart Contract may debit only a Registered Wallet.
 Interaction with the Work after acceptance of this License constitutes consent to
 the Smart Contract terms applicable to that deployment.
-  [Smart Contract address: 0x… — to be completed]
 
 1.7 "Machine Unlearning" shall mean a documented technical process that removes
 the influence of the Work from a trained model, or, where complete removal cannot
@@ -80,22 +79,17 @@ the Work and bind it to the Original Creator.
 1.13 "Licensor" shall mean the Original Creator named in the NOTICE or, where
 stewardship has transferred under Section 3.4, The ITS Collective or its legal
 successor.
-  [Original Creator: Name — to be completed]
-  [Interim Steward: Name — to be completed]
 
 1.14 "You" shall mean the individual or legal entity exercising rights under this
 License.
 
 1.15 "Original Creator" shall mean the person or persons named as original creator
 in the NOTICE.
-  [Name(s) — to be completed]
 
 1.16 "The ITS Collective" shall mean the community of creators and maintainers
 represented, for legal and administrative purposes, by the entity named in the
 NOTICE or, until such entity is registered, by the Interim Steward named in the
 NOTICE.
-  [Legal form / Registered seat / Registration number / Authorized representative(s)
-   — to be completed]
 
 1.17 "Registered Wallet" shall mean a wallet address controlled by You and
 registered with the Smart Contract, or a wallet that has authorized debits or
@@ -110,6 +104,11 @@ evidence and triggers remedies subject to this License.
 decryption, execution, routing, validation, or royalty processing by participants
 of the ITS ecosystem toward an actor for whom a final Violation Attestation or
 governance decision exists.
+
+1.20 "NOTICE" shall mean the NOTICE file distributed with the Work, which
+identifies the Original Creator, the Interim Steward or registered legal entity
+of The ITS Collective, the Core Intent, and the applicable Smart Contract
+address(es).
 
 2. GRANT OF LICENSE
 
