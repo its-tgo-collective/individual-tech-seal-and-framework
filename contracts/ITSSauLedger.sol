@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: LicenseRef-ITS-Draft
-// Status: Unreleased Draft (baseline ITS v1.5.0)
+// SPDX-License-Identifier: LicenseRef-ITS-Public-License-1.2.0
+// Status: Released (ITS v1.6.0)
+// NOTE: tgoGovernance should be a Timelock or Multi-Sig in production.
 pragma solidity ^0.8.24;
 
 /// @title ITS Stable Accounting Unit Ledger
@@ -12,20 +13,32 @@ contract ITSSauLedger {
     uint256 public totalReserve;
 
     event WalletRegistered(address indexed wallet, bool status);
+    event GovernanceTransferred(address indexed from, address indexed to);
     event ReserveDeposited(address indexed from, uint256 amount, bytes32 proof);
     event PayoutExecuted(bytes32 indexed sealId, address indexed to, uint256 amount, bytes32 usageProof);
+
+    modifier onlyGovernance() {
+        require(msg.sender == tgoGovernance, "ONLY_TGO_GOVERNANCE");
+        _;
+    }
 
     modifier onlyRegistered(address a) {
         require(registeredWallets[a], "NOT_REGISTERED_WALLET");
         _;
     }
 
-    constructor(address _tgoGovernance) {
-        tgoGovernance = _tgoGovernance;
+    constructor(address governance) {
+        require(governance != address(0), "ZERO_GOVERNANCE");
+        tgoGovernance = governance;
     }
 
-    function setRegisteredWallet(address wallet, bool status) external {
-        require(msg.sender == tgoGovernance, "ONLY_TGO");
+    function transferGovernance(address newGovernance) external onlyGovernance {
+        require(newGovernance != address(0), "ZERO_GOVERNANCE");
+        emit GovernanceTransferred(tgoGovernance, newGovernance);
+        tgoGovernance = newGovernance;
+    }
+
+    function setRegisteredWallet(address wallet, bool status) external onlyGovernance {
         registeredWallets[wallet] = status;
         emit WalletRegistered(wallet, status);
     }
@@ -48,8 +61,8 @@ contract ITSSauLedger {
 
     function payoutFromEscrow(bytes32 sealId, address to, uint256 amount, bytes32 usageProof)
         external
+        onlyGovernance
     {
-        require(msg.sender == tgoGovernance, "ONLY_TGO");
         require(totalReserve >= amount, "INSUFFICIENT_RESERVE");
         require(registeredWallets[to], "NOT_REGISTERED_WALLET");
         totalReserve -= amount;
