@@ -1,8 +1,8 @@
 # ITS Value, AI Token Usage & Stable Accounting Specification
 
-Status: Draft – Unreleased
-Baseline: ITS v1.5.0 (Concept DOI: 10.5281/zenodo.24055640)
-Date-Baseline: 2026-12-12
+Status: Released
+Baseline: ITS v1.6.0 (Concept DOI: 10.5281/zenodo.24055640)
+Date-Baseline: 2026-12-20
 
 ## 1. Purpose
 This specification defines how value generated through AI training, fine-tuning,
@@ -23,8 +23,9 @@ Core separation:
 - Fiat escrow / SDR basket (primary stability layer),
 - TEE-verified compute credits (minor slice, standardized baseline),
 - optionally short-term sovereign/commodity reserve (subject to TGO vote).
-2.3 Backing weights are configured by Threshold Consensus and published on-chain.
-  [Initial weights: e.g. 80% Fiat/SDR, 15% Compute-Credit, 5% Reserve — to be completed]
+2.3 Initial backing weights shall be 80% Fiat/SDR, 15% Compute-Credit, and 5%
+Reserve. Weights are published on-chain and may only be changed via Threshold
+Consensus.
 2.4 SAU has no public order book, no AMM pool, no staking yield, and grants zero
 governance weight.
 2.5 Transfers are restricted to Registered Wallets, escrow/bond pools, treasury,
@@ -50,9 +51,8 @@ a binding Pre-Usage Quote from `ITSQuoteEngine`:
 4.2 The operator must fund Escrow/Bond equal to the Quote before access is
 released. No Escrow/Bond shall mean no decryption or execution.
 4.3 True-up:
-- If actual token usage exceeds estimate, additional settlement is capped at a
-  pre-configured ceiling (e.g. +20% of initial Quote, or a fixed multiple of
-  Escrow) unless a new Quote is requested.
+- If actual token usage exceeds estimate, additional settlement is capped at
+  twenty percent (20%) of the initial Quote unless a new Quote is requested.
 - Positive impact revision by TGO may trigger supplementary payout to creators
   from Impact Fund or reserve without open-ended liability for the operator.
 4.4 Expired or unused Escrow is refunded minus oracle and attestation fees.
