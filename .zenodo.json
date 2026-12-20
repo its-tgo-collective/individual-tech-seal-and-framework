@@ -1,12 +1,16 @@
 {
-  "title": "Individual Tech Seal (ITS) — .seal Sovereign Data Container Specification",
+  "title": "Individual Tech Seal (ITS) Framework",
+  "description": "Hardware-bound .seal data container format, Z6 hardware enforcement vector, Aura creator binding, dual-chain proof architecture, and smart-contract royalty/penalty layer. Concept and philosophical texts are released under CC0-1.0; specifications, reference implementation, contracts, and .seal/Z6 definitions are released under the ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md).",
   "upload_type": "software",
-  "version": "1.3.0",
-  "publication_date": "2026-11-15",
+  "version": "1.6.0",
+  "publication_date": "2026-12-20",
+  "language": "eng",
   "license": "CC0-1.0",
   "access_right": "open",
   "creators": [
-    { "name": "The ITS-TGO Collective" }
+    {
+      "name": "The ITS-TGO Collective"
+    }
   ],
   "keywords": [
     "data-sovereignty",
@@ -25,22 +29,24 @@
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24056813",
-      "relation": "isPartOf",
+      "relation": "references",
       "resource_type": "other"
     },
     {
       "identifier": "10.5281/zenodo.24093654",
-      "relation": "isReferencedBy",
+      "relation": "references",
       "resource_type": "other"
     },
     {
       "identifier": "10.5281/zenodo.24660460",
-      "relation": "isSupplementedBy",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24698749",
+      "relation": "references",
       "resource_type": "software"
     }
   ],
-  "communities": [
-    { "identifier": "its-collective" }
-  ],
-  "grants": []
+  "notes": "Concept and philosophical texts: CC0-1.0. Specifications, reference implementation, contracts, .seal and Z6 definitions: ITS Public License v1.2.0 (see LICENSE.md and NOTICE.md). Names ITS, TGO, Aura, Z6 are reserved trademarks."
 }
