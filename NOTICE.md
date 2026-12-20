@@ -1,12 +1,34 @@
 # NOTICE
 
-This product is licensed under the ITS Public License v1.1 (see LICENSE file).
+Repository: individual-tech-seal-and-framework
+Release: 1.6.0 (2026-12-20)
 
-## 1. Core Contributors
-*   **The ITS-TGO Collective** (Original Creator and Maintainer)
+## Licensor and legal identification (to be completed)
 
-## 2. Dependencies
-This project does not bundle any third-party software that requires attribution in this file. 
+- Original Creator: <name>
+- Interim Steward (if no legal entity is registered): <name>
+- Legal entity of The ITS Collective (if registered): <name>
+- Legal form: <e.V. / eG / Stiftung / other>
+- Registered seat: <street, postal code, city, country>
+- Registration number: <number, if any>
+- Authorized representative(s): <name(s)>
 
----
-*Disclaimer: This NOTICE file is for attribution and transparency purposes only. It is a dynamic ledger monitored by the Z5 and Z7 Vectors. It is not a license and does not modify, extend, or supersede the terms of the LICENSE file. The Z6 Vector enforces penalties for malicious attribution removal.*
+## Core Intent (to be completed)
+
+<original philosophical intent and core purpose of the Work at the time of
+creation>
+
+## Smart Contract addresses (to be completed)
+
+- ITSRoyaltyEngine: 0x…
+- ITSSauLedger: 0x…
+- ITSQuoteEngine: 0x…
+- TGO Governance / Multi-Sig: 0x…
+
+## License mapping
+
+- Concept and philosophical texts (MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementation, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
