@@ -64,6 +64,16 @@ The Individual Tech Seal (ITS) is the technical foundation for a broader ecosyst
 
 The ITS protects the code; the TGO protects the human behind it.
 
+## License
+
+- Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
+
+See NOTICE.md for licensor identification, Core Intent, and contract addresses.
+
 ## Resources
 
 *   **ITS Concept (Concept DOI):** [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
