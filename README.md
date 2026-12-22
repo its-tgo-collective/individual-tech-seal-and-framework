@@ -4,7 +4,8 @@
 
 > NEW: Read our [MANIFESTO.md](MANIFESTO.md) to understand the philosophical foundation, and the [ECOSYSTEM_MAP.md](ECOSYSTEM_MAP.md) to see how the five repositories interconnect.
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24055640-blue)](https://doi.org/10.5281/zenodo.24055640)
+[![Version DOI](https://img.shields.io/badge/Version%20DOI-10.5281%2Fzenodo.25455217-blue)](https://doi.org/10.5281/zenodo.25455217)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24055640-lightgrey)](https://doi.org/10.5281/zenodo.24055640)
 
 Status: Release v1.6.0 — Distributed Vulnerability Economy, Physical Architecture & Stable Accounting  
 License for this Text: CC0 1.0 Universal (Public Domain)  
@@ -74,7 +75,8 @@ See NOTICE.md for licensor identification, Core Intent, and contract addresses.
 
 ## Resources
 
-- ITS Concept (Concept DOI): [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
+- ITS v1.6.0 (Version DOI): [10.5281/zenodo.25455217](https://doi.org/10.5281/zenodo.25455217)
+- ITS Concept (Concept DOI, always latest): [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
 - TGO Framework (Concept DOI): [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
 - ITS Art & NFT Protocol (Concept DOI): [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
 - DNS-Mesh (Concept DOI): [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
