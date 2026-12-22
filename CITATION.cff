@@ -1,14 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this framework, please cite it as below."
+message: "If you use this framework, please cite this specific version or the Concept DOI."
 title: "Individual Tech Seal (ITS) Framework"
 type: software
 authors:
   - name: "The ITS-TGO Collective"
 version: 1.6.0
-doi: "10.5281/zenodo.24055640"
+doi: "10.5281/zenodo.25455217"
 date-released: "2026-12-20"
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/individual-tech-seal-and-framework"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24055640"
+    description: "Concept DOI (always latest version)"
 references:
   - type: generic
     title: "TGO Framework (Tech-Governance-Organization)"
