@@ -81,9 +81,3 @@ See NOTICE.md for licensor identification, Core Intent, and contract addresses.
 - ITS Art & NFT Protocol (Concept DOI): [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
 - DNS-Mesh (Concept DOI): [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
 - NFO (Concept DOI): [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
-
-## Prototypes
-
-Experimental drafts (unreleased, no version DOI):
-- `prototypes/seal-v0.3/` – Rust prototype of the `.seal` container with
-  trap declarations and a quorum-gated Swamp responder.
