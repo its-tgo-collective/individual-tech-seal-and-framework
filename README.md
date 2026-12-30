@@ -65,6 +65,15 @@ The Individual Tech Seal (ITS) is the technical foundation for a broader ecosyst
 
 The ITS protects the code; the TGO protects the human behind it.
 
+## Prototypes
+
+Experimental drafts (unreleased, no version DOI):
+- `prototypes/seal-v0.3/` – Rust prototype of the `.seal` container with
+  trap declarations and a quorum-gated Swamp responder.
+- `prototypes/seal-provenance-token/` – Standalone PQC-encrypted provenance
+  and usage-marker prototype (ML-KEM-768 + ML-DSA-65). Runs without the TGO
+  network; exports a Merkle root for later Storage-Chain anchoring.
+
 ## License
 
 - Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
@@ -81,9 +90,3 @@ See NOTICE.md for licensor identification, Core Intent, and contract addresses.
 - ITS Art & NFT Protocol (Concept DOI): [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
 - DNS-Mesh (Concept DOI): [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
 - NFO (Concept DOI): [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
-
-## Prototypes
-
-Experimental drafts (unreleased, no version DOI):
-- `prototypes/seal-v0.3/` – Rust prototype of the `.seal` container with
-  trap declarations and a quorum-gated Swamp responder.
